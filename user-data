@@ -1,0 +1,9 @@
+#cloud-config
+hostname: #your_hostname_vps
+ssh_pwauth: true
+
+users:
+  - name: #your_user
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    passwd: #your_user_password (hash)
